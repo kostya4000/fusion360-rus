@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="CmMKSUnitSystemName" devLabel="cm modeling length with MKS (m, kg, second, Celsius) units" translation="Длина моделирования см в единицах МКС (м, кг, секунда, Цельсия)" />
+	<label commandName="Hello3DAssetName" devLabel="Hello3D" translation="Привет3D" />
+	<label commandName="Hello3DDocDesc" devLabel="A document used to create simple 3D geometries" translation="Документ, используемый для создания простых 3D-геометрий." />
+	<label commandName="Hello3DDocName" devLabel="Hello3D Document" translation="Привет3D-документ" />
+	<label commandName="ImperialUnitSystemName" devLabel="Imperial (foot, lbmass, second, Fahrenheit) units" translation="Имперские единицы измерения (футы, фунты массы, секунды, градусы Фаренгейта)" />
+	<label commandName="InchImperialUnitSystemName" devLabel="inch modeling length with imperial (foot, lbmass, second, Fahrenheit) units" translation="длина моделирования в дюймах с британскими единицами измерения (футы, фунты массы, секунды, градусы Фаренгейта)" />
+	<label commandName="MmMKSUnitSystemName" devLabel="mm modeling length with MKS (m, kg, second, Celsius) units" translation="длина моделирования в мм в единицах МКС (м, кг, секунда, Цельсий)" />
+</Resource>

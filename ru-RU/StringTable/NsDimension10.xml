@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="DimensionSelectionCategory" devLabel="Dimension" translation="Измерение" />
+	<label commandName="DimensionSelectionId" devLabel="Dimension" translation="Измерение" />
+	<label commandName="DimensionsSelectionId" devLabel="Dimensions" translation="Размеры" />
+</Resource>

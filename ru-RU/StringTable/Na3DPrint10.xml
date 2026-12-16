@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="CmMKSUnitSystemName" devLabel="cm modeling length with MKS (m, kg, second, Celsius) units" translation="Длина моделирования см в единицах МКС (м, кг, секунда, Цельсия)" />
+	<label commandName="GenerateSupportsGenericError" devLabel="Supports generation failed due to invalid input" translation="Генерация поддержки не удалась из-за неверного ввода." />
+	<label commandName="ImperialUnitSystemName" devLabel="Imperial (foot, lbmass, second, Fahrenheit) units" translation="Имперские единицы измерения (футы, фунты массы, секунды, градусы Фаренгейта)" />
+	<label commandName="InchImperialUnitSystemName" devLabel="inch modeling length with imperial (foot, lbmass, second, Fahrenheit) units" translation="длина моделирования в дюймах с британскими единицами измерения (футы, фунты массы, секунды, градусы Фаренгейта)" />
+	<label commandName="MmMKSUnitSystemName" devLabel="mm modeling length with MKS (m, kg, second, Celsius) units" translation="длина моделирования в мм в единицах МКС (м, кг, секунда, Цельсий)" />
+	<label commandName="NextValidChildPrintConfigurationName" devLabel="Print Setup" translation="Настройка печати" />
+	<label commandName="PrintConfigurationSelectionId" devLabel="PrintConfiguration" translation="ПечатьКонфигурация" />
+	<label commandName="PrintConfigurationsSelectionCategory" devLabel="Configuration Collection" translation="Коллекция конфигураций" />
+</Resource>

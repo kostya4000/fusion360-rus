@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="SimGenerativeAdditiveMethodGroup" devLabel="Additive" translation="Добавка" />
+	<label commandName="SimGenerativeAllMethodssGroup" devLabel="All methods" translation="Все методы" />
+	<label commandName="SimGenerativeCuttingMethodGroup" devLabel="2-axis Cutting" translation="2-осевая резка" />
+	<label commandName="SimGenerativeDieCastingMethodGroup" devLabel="Die Casting" translation="Литье под давлением" />
+	<label commandName="SimGenerativeFrameMethodGroup" devLabel="Frame" translation="Рамка" />
+	<label commandName="SimGenerativeMillingMethodGroup" devLabel="Milling" translation="Фрезерование" />
+	<label commandName="SimGenerativeUnrestrictedMethodGroup" devLabel="Unrestricted" translation="Неограниченный" />
+	<label commandName="SimJobLimitElementCountMeshSizeExceeded" devLabel="The current maximum mesh size of %1% elements has been exceeded." translation="Превышен текущий максимальный размер сетки %1% элементов." />
+	<label commandName="SimJobLimitGenericMeshSizeExceeded" devLabel="The current maximum mesh size has been exceeded." translation="Превышен текущий максимальный размер сетки." />
+	<label commandName="SimJobLimitGenericMeshSizeExceededRectification" devLabel="Please increase the average element size and/or simplify the model and try solving again." translation="Пожалуйста, увеличьте средний размер элемента и/или упростите модель и попробуйте решить еще раз." />
+	<label commandName="SimJobLimitModalMeshSizeExceededRectification" devLabel="Please increase the average element size, decrease the number of modes and/or simplify the model and try solving again." translation="Пожалуйста, увеличьте средний размер элемента, уменьшите количество режимов и/или упростите модель и попробуйте решить еще раз." />
+	<label commandName="Sim_IDS_DIFFERENT_BODY_COUNT" devLabel="One or more configurations result in a different number of bodies than the base configuration.&#10;These configurations will not be solved." translation="В результате одной или нескольких конфигураций количество тел отличается от базовой конфигурации.&#10;Эти конфигурации не будут решены." />
+	<label commandName="Sim_IDS_ERR_FAILED_GEN_CONFIG" devLabel="Failed to generate configuration" translation="Не удалось создать конфигурацию" />
+	<label commandName="Sim_IDS_MESH_WARN_BODY_TOO_THIN" devLabel="Certain parts of the model are extremely thin, which can lead to long meshing/solution times and numerical instabilities in the results. Please use careful judgment when interpreting the results." translation="Некоторые части модели чрезвычайно тонкие, что может привести к длительному времени построения сетки/решения и численной нестабильности результатов. Пожалуйста, будьте осторожны при интерпретации результатов." />
+	<label commandName="Sim_IDS_MESH_WARN_LOCAL_SIZE_VERY_SMALL" devLabel="Warning: Local mesh control '%s' specifies a very small element size." translation="Предупреждение: элемент управления локальной сеткой «%s» указывает очень маленький размер элемента." />
+	<label commandName="Sim_IDS_MESH_WARN_THIN_BODY" devLabel="Body '%s' is thin." translation="Тело '%s' худое." />
+	<label commandName="Sim_IDS_NO_CONTACT_BODY" devLabel="Warning: There are no contacts attached to body(s): %s" translation="Предупреждение: к корпусу(ам) не прикреплены контакты: %s" />
+	<label commandName="Sim_IDS_NO_SOLID_BODY" devLabel="Error processing the geometry. The model contains no solid body." translation="Ошибка обработки геометрии. Модель не содержит твердого тела." />
+	<label commandName="Sim_IDS_PROGRESS_BAR_TEXTTOP_BREP_COMPUTE" devLabel="Computing geometry..." translation="Вычисление геометрии..." />
+	<label commandName="Sim_IDS_PROGRESS_BAR_TEXTTOP_CONTACT_COMPUTE" devLabel="Computing contacts..." translation="Вычисление контактов..." />
+	<label commandName="Sim_IDS_PROGRESS_BAR_TEXTTOP_MESH_COMPUTE" devLabel="Computing mesh..." translation="Вычислительная сетка..." />
+	<label commandName="Sim_IDS_PROGRESS_BAR_TEXTTOP_MESH_REFINE1" devLabel="Adaptive Refinement Setup..." translation="Адаптивная настройка уточнения..." />
+	<label commandName="Sim_IDS_PROGRESS_BAR_TEXTTOP_MESH_REFINE2" devLabel="Adaptive Refinement..." translation="Адаптивная доработка..." />
+	<label commandName="Sim_IDS_PROGRESS_BAR_TEXTTOP_RESULT_COMPUTE" devLabel="Computing results..." translation="Результаты вычислений..." />
+	<label commandName="Sim_IDS_SERVER_ERR0" devLabel="" translation="" />
+	<label commandName="Sim_IDS_SERVER_ERR1" devLabel="Internal solver error" translation="Внутренняя ошибка решателя" />
+	<label commandName="Sim_IDS_SERVER_ERR10" devLabel="Not enough constraints and not balanced load" translation="Недостаточно ограничений и несбалансированная нагрузка" />
+	<label commandName="Sim_IDS_SERVER_ERR100" devLabel="Internal Error # 100" translation="Внутренняя ошибка № 100" />
+	<label commandName="Sim_IDS_SERVER_ERR101" devLabel="Internal Error # 101" translation="Внутренняя ошибка № 101" />
+	<label commandName="Sim_IDS_SERVER_ERR11" devLabel="Error opening the mesh file" translation="Ошибка открытия файла сетки." />
+	<label commandName="Sim_IDS_SERVER_ERR12" devLabel="Error opening the debug output file" translation="Ошибка открытия выходного файла отладки." />
+	<label commandName="Sim_IDS_SERVER_ERR13" devLabel="Error processing the mesh" translation="Ошибка обработки сетки" />
+	<label commandName="Sim_IDS_SERVER_ERR14" devLabel="There are no new DOFs for the current p-cycle" translation="Новых степеней свободы для текущего p-цикла нет." />
+	<label commandName="Sim_IDS_SERVER_ERR15" devLabel="Not enough memory to continue operation" translation="Недостаточно памяти для продолжения работы" />
+	<label commandName="Sim_IDS_SERVER_ERR16" devLabel="Improper constraints, material or mesh" translation="Неправильные зависимости, материал или сетка" />
+	<label commandName="Sim_IDS_SERVER_ERR17" devLabel="Not enough constraints" translation="Недостаточно ограничений" />
+	<label commandName="Sim_IDS_SERVER_ERR18" devLabel="Internal Error # ps_1" translation="Внутренняя ошибка № ps_1" />
+	<label commandName="Sim_IDS_SERVER_ERR19" devLabel="Internal Error # ps_2" translation="Внутренняя ошибка № ps_2" />
+	<label commandName="Sim_IDS_SERVER_ERR2" devLabel="Load not defined" translation="Нагрузка не определена" />
+	<label commandName="Sim_IDS_SERVER_ERR20" devLabel="Internal Error # ps_3" translation="Внутренняя ошибка № ps_3" />
+	<label commandName="Sim_IDS_SERVER_ERR201" devLabel="Internal Error # 201" translation="Внутренняя ошибка № 201" />
+	<label commandName="Sim_IDS_SERVER_ERR202" devLabel="Internal Error # 202" translation="Внутренняя ошибка № 202" />
+	<label commandName="Sim_IDS_SERVER_ERR204" devLabel="Internal Error # 204" translation="Внутренняя ошибка № 204" />
+	<label commandName="Sim_IDS_SERVER_ERR206" devLabel="Internal Error # 206" translation="Внутренняя ошибка № 206" />
+	<label commandName="Sim_IDS_SERVER_ERR208" devLabel="Internal Error # 208" translation="Внутренняя ошибка № 208" />
+	<label commandName="Sim_IDS_SERVER_ERR21" devLabel="Error opening the tetrahedra data file" translation="Ошибка открытия файла данных тетраэдров." />
+	<label commandName="Sim_IDS_SERVER_ERR210" devLabel="Internal Error # 210" translation="Внутренняя ошибка № 210" />
+	<label commandName="Sim_IDS_SERVER_ERR212" devLabel="Internal Error # 212" translation="Внутренняя ошибка № 212" />
+	<label commandName="Sim_IDS_SERVER_ERR216" devLabel="Internal Error # 216" translation="Внутренняя ошибка № 216" />
+	<label commandName="Sim_IDS_SERVER_ERR22" devLabel="Error opening the result file" translation="Ошибка открытия файла результатов" />
+	<label commandName="Sim_IDS_SERVER_ERR23" devLabel="Unable to create a temporary file" translation="Невозможно создать временный файл" />
+	<label commandName="Sim_IDS_SERVER_ERR24" devLabel="Error while closing a temporary file" translation="Ошибка при закрытии временного файла" />
+	<label commandName="Sim_IDS_SERVER_ERR25" devLabel="Error while reading from a temporary file" translation="Ошибка при чтении из временного файла" />
+	<label commandName="Sim_IDS_SERVER_ERR26" devLabel="Error while writing to a temporary file" translation="Ошибка при записи во временный файл" />
+	<label commandName="Sim_IDS_SERVER_ERR27" devLabel="Simulation canceled" translation="Моделирование отменено" />
+	<label commandName="Sim_IDS_SERVER_ERR28" devLabel="Bad modeling parameter - some faces have disappeared!" translation="Плохой параметр моделирования - исчезли некоторые лица!" />
+	<label commandName="Sim_IDS_SERVER_ERR29" devLabel="Error executing the solver." translation="Ошибка выполнения решателя." />
+	<label commandName="Sim_IDS_SERVER_ERR3" devLabel="Unacceptable combination of boundary condition and element type" translation="Недопустимое сочетание граничного условия и типа элемента." />
+	<label commandName="Sim_IDS_SERVER_ERR30" devLabel="Internal Error # 30" translation="Внутренняя ошибка № 30" />
+	<label commandName="Sim_IDS_SERVER_ERR301" devLabel="Internal Error # 301" translation="Внутренняя ошибка № 301" />
+	<label commandName="Sim_IDS_SERVER_ERR31" devLabel="Internal Error: Can not use the same file for the input and the output" translation="Внутренняя ошибка: невозможно использовать один и тот же файл для ввода и вывода." />
+	<label commandName="Sim_IDS_SERVER_ERR32" devLabel="Internal Error: Can not open the thermal load file." translation="Внутренняя ошибка: невозможно открыть файл тепловой нагрузки." />
+	<label commandName="Sim_IDS_SERVER_ERR33" devLabel="Error reading the thermal load file." translation="Ошибка чтения файла тепловой нагрузки." />
+	<label commandName="Sim_IDS_SERVER_ERR34" devLabel="Add-in format is not supported." translation="Формат надстройки не поддерживается." />
+	<label commandName="Sim_IDS_SERVER_ERR35" devLabel="Internal solver error. Can not process the contacts." translation="Внутренняя ошибка решателя. Не могу обработать контакты." />
+	<label commandName="Sim_IDS_SERVER_ERR36" devLabel="Some rigid body modes remain after application of constraints" translation="Некоторые режимы твердого тела остаются после применения ограничений." />
+	<label commandName="Sim_IDS_SERVER_ERR37" devLabel="Load is directed along a rigid body mode" translation="Нагрузка направлена ​​вдоль режима твердого тела" />
+	<label commandName="Sim_IDS_SERVER_ERR38" devLabel="Can not open the pre-stress file" translation="Не могу открыть файл предварительного стресса" />
+	<label commandName="Sim_IDS_SERVER_ERR39" devLabel="Error reading the pre-stress file" translation="Ошибка чтения файла предварительного напряжения" />
+	<label commandName="Sim_IDS_SERVER_ERR4" devLabel="Degenerate element" translation="Вырожденный элемент" />
+	<label commandName="Sim_IDS_SERVER_ERR40" devLabel="Improper preloading" translation="Неправильная предварительная загрузка" />
+	<label commandName="Sim_IDS_SERVER_ERR41" devLabel="Mesh at the contacts is too coarse. It is recommended to use local mesh control in the areas of high stress concentration." translation="Сетка на контактах слишком грубая. В зонах повышенной концентрации напряжений рекомендуется использовать локальное управление сеткой." />
+	<label commandName="Sim_IDS_SERVER_ERR42" devLabel="The assembly breaks up into disjointed pieces" translation="Сборка распадается на отдельные части." />
+	<label commandName="Sim_IDS_SERVER_ERR43" devLabel="Nonlinear iterations diverge" translation="Нелинейные итерации расходятся" />
+	<label commandName="Sim_IDS_SERVER_ERR44" devLabel="Internal Error: Data import failed" translation="Внутренняя ошибка: не удалось импортировать данные." />
+	<label commandName="Sim_IDS_SERVER_ERR45" devLabel="Error processing the contacts" translation="Ошибка обработки контактов" />
+	<label commandName="Sim_IDS_SERVER_ERR5" devLabel="Internal Error # 5" translation="Внутренняя ошибка № 5" />
+	<label commandName="Sim_IDS_SERVER_ERR555" devLabel="Internal Error #555" translation="Внутренняя ошибка № 555" />
+	<label commandName="Sim_IDS_SERVER_ERR6" devLabel="Element material is not defined" translation="Материал элемента не определен" />
+	<label commandName="Sim_IDS_SERVER_ERR600" devLabel="Internal Error: SAT translation failed" translation="Внутренняя ошибка: не удалось выполнить перевод SAT." />
+	<label commandName="Sim_IDS_SERVER_ERR601" devLabel="Internal Error: Regularization failed" translation="Внутренняя ошибка: регуляризация не удалась." />
+	<label commandName="Sim_IDS_SERVER_ERR602" devLabel="Unknown error in geometry builder" translation="Неизвестная ошибка в построителе геометрии" />
+	<label commandName="Sim_IDS_SERVER_ERR612" devLabel="Currently import of surface models is not supported" translation="В настоящее время импорт моделей поверхностей не поддерживается." />
+	<label commandName="Sim_IDS_SERVER_ERR613" devLabel="Geometry translation failed. Solid body breaks into multiple bodies or into disconnected surfaces" translation="Трансляция геометрии не удалась. Твердое тело распадается на несколько тел или на несвязанные поверхности." />
+	<label commandName="Sim_IDS_SERVER_ERR614" devLabel="Geometry processing failed. Solid body could not be mapped back to any Simulus entity" translation="Обработка геометрии не удалась. Твердое тело не удалось сопоставить ни с одним объектом Simulus." />
+	<label commandName="Sim_IDS_SERVER_ERR615" devLabel="Body '%s' cannot be processed." translation="Тело '%s' не может быть обработано." />
+	<label commandName="Sim_IDS_SERVER_ERR7" devLabel="Material property set is not defined" translation="Набор свойств материала не определен" />
+	<label commandName="Sim_IDS_SERVER_ERR701" devLabel="Simulation canceled" translation="Моделирование отменено" />
+	<label commandName="Sim_IDS_SERVER_ERR702" devLabel="Mesh failed: Unknown error" translation="Сбой сетки: неизвестная ошибка" />
+	<label commandName="Sim_IDS_SERVER_ERR703" devLabel="Mesh failed: Very large number of elements generated, mesher cannot proceed further" translation="Ошибка создания сетки: сгенерировано очень большое количество элементов, создание сетки не может продолжить работу." />
+	<label commandName="Sim_IDS_SERVER_ERR704" devLabel="Mesh failed: Vertex failure" translation="Сбой сетки: сбой вершины" />
+	<label commandName="Sim_IDS_SERVER_ERR705" devLabel="Mesh failed: Edge failure" translation="Сетка не удалась: сбой края" />
+	<label commandName="Sim_IDS_SERVER_ERR706" devLabel="Mesh failed: Face failure" translation="Сетка не удалась: сбой лица" />
+	<label commandName="Sim_IDS_SERVER_ERR707" devLabel="Mesh failed: Body failure" translation="Сетка не удалась: отказ тела" />
+	<label commandName="Sim_IDS_SERVER_ERR708" devLabel="Mesh failed: Curvature failure" translation="Сетка не удалась: ошибка кривизны" />
+	<label commandName="Sim_IDS_SERVER_ERR8" devLabel="The load is inconsistent with the boundary conditions" translation="Нагрузка не соответствует граничным условиям" />
+	<label commandName="Sim_IDS_SERVER_ERR9" devLabel="Coordinate system is referenced but not defined" translation="Система координат указана, но не определена" />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER1" devLabel="Solution time: %ss" translation="Время решения: %ss" />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER2" devLabel="Computed %s frequency modes" translation="Вычисленные частотные режимы %s" />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER3" devLabel="Soft spring was added" translation="Добавлена ​​мягкая пружина." />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER4" devLabel="Model separates into %s independent groups of bodies" translation="Модель разделяется на %s независимых групп тел." />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER5" devLabel="Mesh at contact %s is too coarse" translation="Сетка на контакте %s слишком грубая." />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER6" devLabel="Contact %s: direction of the non-bonded edge-to-edge contact can not be determined" translation="Контакт %s: направление несвязанного межкраевого контакта невозможно определить." />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER7" devLabel="The deformation is large compared to the model size. Please verify that load and constraint settings are appropriately scaled." translation="Деформация велика по сравнению с размером модели. Убедитесь, что настройки нагрузки и ограничений масштабированы соответствующим образом." />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER8" devLabel="Number of equations solved: %s" translation="Количество решенных уравнений: %s" />
+	<label commandName="Sim_IDS_SIMULATION_LOG_SERVER9" devLabel="Computed %s buckling modes" translation="Рассчитанные формы потери устойчивости %s" />
+	<label commandName="Sim_IDS_SIM_ERROR_COMPUTE_MESH" devLabel="Compute mesh before proceeding." translation="Прежде чем продолжить, вычислите сетку." />
+	<label commandName="Sim_IDS_SIM_ERROR_CONTACTS" devLabel="Compute automatic contacts before proceeding." translation="Прежде чем продолжить, рассчитайте автоматические контакты." />
+	<label commandName="Sim_IDS_SIM_ERROR_DESIGN_PARA_HAS_DEPENDENT" devLabel="One or more parameters in the Parametric Table have dependent objects which are not allowed in the Table, and must be removed: %s" translation="Один или несколько параметров в таблице параметров имеют зависимые объекты, которые не разрешены в таблице и должны быть удалены: %s" />
+	<label commandName="Sim_IDS_SIM_ERROR_INVALIDCONSTRAINT" devLabel="Invalid constraint: %s" translation="Недопустимое ограничение: %s" />
+	<label commandName="Sim_IDS_SIM_ERROR_INVALIDLOAD" devLabel="Invalid load: %s" translation="Неверная нагрузка: %s" />
+	<label commandName="Sim_IDS_SIM_ERROR_INVALIDSHELL" devLabel="Invalid shell: %s" translation="Неверная оболочка: %s" />
+	<label commandName="Sim_IDS_SIM_ERROR_INVALIDSHELLDEFINITION" devLabel="Invalid shell definition (unconnected lumps/gaps): %s" translation="Неверное определение оболочки (несвязанные выступы/пробелы): %s" />
+	<label commandName="Sim_IDS_SIM_ERROR_LOADONFIX" devLabel="All loads are acting on entities which have fixed constraints applied on them" translation="Все нагрузки действуют на объекты, к которым применяются фиксированные ограничения." />
+	<label commandName="Sim_IDS_SIM_ERROR_MATERIALS" devLabel="Can not run. Some materials are not defined correctly. Please assign a valid override material in the Assign Materials dialog." translation="Не могу бежать. Некоторые материалы определены неправильно. Назначьте допустимый переопределенный материал в диалоговом окне «Назначить материалы»." />
+	<label commandName="Sim_IDS_SIM_ERROR_MESH_FAILURE" devLabel="Repair mesh failures before proceeding." translation="Прежде чем продолжить, устраните неисправности сетки." />
+	<label commandName="Sim_IDS_SIM_ERROR_MESH_OUTOFDATE" devLabel="Update mesh before proceeding." translation="Прежде чем продолжить, обновите сетку." />
+	<label commandName="Sim_IDS_SIM_ERROR_NOCONSTRAINT" devLabel="No constraint defined." translation="Ограничение не определено." />
+	<label commandName="Sim_IDS_SIM_ERROR_NOLOAD" devLabel="No load defined." translation="Нагрузка не определена." />
+</Resource>

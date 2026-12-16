@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="LocalFileExportedCloudUploadFailed" devLabel="Failed to upload the exported file to the cloud. Please try again." translation="Не удалось загрузить экспортированный файл в облако. Пожалуйста, попробуйте еще раз." />
+	<label commandName="PropertySerializerRegistry_write_fail" devLabel="All registered write callbacks failed for this property." translation="Не удалось выполнить все зарегистрированные обратные вызовы записи для этого свойства." />
+	<label commandName="PropertySerializerRegistry_write_no_cb" devLabel="No registered write callback for this property type." translation="Для этого типа свойства нет зарегистрированного обратного вызова записи." />
+</Resource>

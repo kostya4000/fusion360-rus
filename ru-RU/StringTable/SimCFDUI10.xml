@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="SimAverageElementSizeTooltip" devLabel="Average element length relative to the diagonal measurement of the model bounding box. 5% to 10% recommended." translation="Средняя длина элемента относительно диагонального измерения ограничивающей рамки модели. Рекомендуется от 5% до 10%." />
+	<label commandName="SimCFD" devLabel="CFD" translation="" />
+	<label commandName="SimCFDAverageElementSize2DLabel" devLabel="Average Element Size - Shells (% of model size)" translation="Средний размер элемента — оболочки (% от размера модели)" />
+	<label commandName="SimCFDAverageElementSizeLabel" devLabel="Average Element Size - Solids (% of model size)" translation="Средний размер элемента — твердые тела (% от размера модели)" />
+	<label commandName="SimCFDAverageElementSizeTooltip" devLabel="Average element length relative to the diagonal measurement of the model bounding box. 5% to 10% recommended." translation="Средняя длина элемента относительно диагонального измерения ограничивающей рамки модели. Рекомендуется от 5% до 10%." />
+	<label commandName="SimCFDCloudSolveCmd" devLabel="Solve" translation="Решать" />
+	<label commandName="SimCFDCloudSolveCmdTextDesc1" devLabel="Runs your simulations in the cloud." translation="Запускает ваши симуляции в облаке." />
+	<label commandName="SimCFDCloudSolveCmdTextDesc2" devLabel="If you are signed into your Autodesk account, the Simulation Job Manager automatically starts the solve; otherwise, you are prompted to log into your Autodesk account." translation="Если вы вошли в свою учетную запись Autodesk, Диспетчер заданий моделирования автоматически запускает решение; в противном случае вам будет предложено войти в свою учетную запись Autodesk." />
+	<label commandName="SimCFDCurvedMeshElementsCheckBox" devLabel="Enhancement Layers" translation="Слои улучшения" />
+	<label commandName="SimCFDDesc" devLabel="Study fluid flow and heat transfer phenomena in applications such as electronics cooling, valve design, LED thermal management, thermal comfort, and product packaging." translation="Изучите явления потока жидкости и теплопередачи в таких приложениях, как охлаждение электроники, конструкция клапанов, управление температурой светодиодов, тепловой комфорт и упаковка продуктов." />
+	<label commandName="SimCFDEditMeshRefinementByEntitiesCmd" devLabel="Edit Local Mesh Control" translation="Редактировать локальный элемент управления сеткой" />
+	<label commandName="SimCFDGeneralSectionLabel" devLabel="General" translation="Общий" />
+	<label commandName="SimCFDGeneralSolveOptionsAutoForcedConvention" devLabel="Auto Forced Convection" translation="Автоматическая принудительная конвекция" />
+	<label commandName="SimCFDGeneralSolveOptionsCompressibility" devLabel="Compressibility" translation="Сжимаемость" />
+	<label commandName="SimCFDGeneralSolveOptionsFlow" devLabel="Flow" translation="Поток" />
+	<label commandName="SimCFDGeneralSolveOptionsGravity" devLabel="Gravity" translation="Гравитация" />
+	<label commandName="SimCFDGeneralSolveOptionsGravityDirection" devLabel="Gravity direction" translation="Направление силы тяжести" />
+	<label commandName="SimCFDGeneralSolveOptionsHeat" devLabel="Heat" translation="Нагревать" />
+	<label commandName="SimCFDGeneralSolveOptionsRadiation" devLabel="Radiation" translation="Радиация" />
+	<label commandName="SimCFDGeneralSolveOptionsTotalTemperature" devLabel="Total Temperature" translation="Общая температура" />
+	<label commandName="SimCFDMeshRefinementByEntitiesCmd" devLabel="Local Mesh Control" translation="Локальное управление сеткой" />
+	<label commandName="SimCFDMeshSectionLabelMesh" devLabel="Mesh" translation="сетка" />
+	<label commandName="SimCFDMinimumElementSizeLabel" devLabel="Minimum Element Size (% of average size)" translation="Минимальный размер элемента (% от среднего размера)" />
+	<label commandName="SimCFDMinimumElementSizeTooltip" devLabel="The mesh size lower limit, while obeying all other mesh settings." translation="Нижний предел размера сетки при соблюдении всех остальных настроек сетки." />
+	<label commandName="SimCFDPreCheckCmd" devLabel="Pre-check" translation="Предварительная проверка" />
+	<label commandName="SimCFDPreCheckCmdTextDesc" devLabel="Check your model prior to running to ensure it has all the settings required for the active simulation type." translation="Перед запуском проверьте свою модель, чтобы убедиться, что она имеет все настройки, необходимые для активного типа моделирования." />
+	<label commandName="SimCFDSolveCmd" devLabel="Solve" translation="Решать" />
+	<label commandName="SimCFDSolveCmdTextDesc" devLabel="Runs your simulations based on the settings you select. Progress bar displays to view the state of the solve." translation="Запускает моделирование на основе выбранных вами настроек. Отображается индикатор выполнения для просмотра состояния решения." />
+	<label commandName="SimCFDThicknessFactorLabel" devLabel="Thickness Factor" translation="" />
+	<label commandName="SimCaseDefaultName" devLabel="Study" translation="Изучать" />
+	<label commandName="SimCaseName" devLabel="Name" translation="Имя" />
+	<label commandName="SimChangeCaseThermalStressToBuckling" devLabel="&#10;- All thermal loads will be removed&#10;- All non-bonded contacts will change to 'Bonded' contact" translation="&#10;- Все тепловые нагрузки будут сняты&#10;- Все несвязанные контакты изменятся на «связанные» контакты." />
+	<label commandName="SimChangeCaseThermalStressToLSS" devLabel="&#10;- All thermal loads will be removed" translation="&#10;- Все тепловые нагрузки будут сняты" />
+	<label commandName="SimChangeCaseThermalStressToModal" devLabel="&#10;- All thermal loads will be removed&#10;- All non-bonded contacts will change to 'Bonded' contact" translation="&#10;- Все тепловые нагрузки будут сняты&#10;- Все несвязанные контакты изменятся на «связанные» контакты." />
+	<label commandName="SimChangeCaseThermalStressToThermal" devLabel="&#10;- All constraints and non-thermal loads will be removed&#10;- All non-bonded contacts will change to 'Bonded' contact" translation="&#10;- Все ограничения и нетепловые нагрузки будут удалены.&#10;- Все несвязанные контакты изменятся на «связанные» контакты." />
+	<label commandName="SimCommandUnitSystemName" devLabel="Override Unit System" translation="Переопределить систему единиц" />
+	<label commandName="SimEmptyStudyName" devLabel="Name of Study is empty" translation="Название исследования пусто" />
+	<label commandName="SimGeneralSolveOptionsAutomaticConvergence" devLabel="Automatic Convergence Assessment" translation="Автоматическая оценка сходимости" />
+	<label commandName="SimGeneralSolveOptionsConvergenceTolerance" devLabel="Convergence Tolerance (%)" translation="Допуск сходимости (%)" />
+	<label commandName="SimGeneralSolveOptionsIterations" devLabel="Iterations" translation="Итерации" />
+	<label commandName="SimInchImperialUnitSystemName" devLabel="U.S. (in)" translation="США (в)" />
+	<label commandName="SimInvalidValue" devLabel="There are some invalid values!" translation="Есть некоторые недопустимые значения!" />
+	<label commandName="SimJobProgressCancelBtn" devLabel="Cancel" translation="Отмена" />
+	<label commandName="SimJobProgressCancelBtnToolTip" devLabel="Cancel the simulation" translation="Отменить симуляцию" />
+	<label commandName="SimMeshRefinementByEntitiesCmdMultiplier" devLabel="Multiplier" translation="Множитель" />
+	<label commandName="SimMeshRefinementByEntitiesCmdRefinement" devLabel="Mesh size" translation="Размер сетки" />
+	<label commandName="SimMeshRefinementByEntitiesCmdSelection" devLabel="Selection" translation="Выбор" />
+	<label commandName="SimMeshRefinementByEntitiesCoarse" devLabel="Coarse" translation="Грубый" />
+	<label commandName="SimMeshRefinementByEntitiesFine" devLabel="Fine" translation="Отлично" />
+	<label commandName="SimResultsStatusUpToDateSolve" devLabel="Results are already available and up-to-date.  Are you sure you want to re-solve?" translation="Результаты уже доступны и актуальны.  Вы уверены, что хотите повторить решение?" />
+	<label commandName="SimSICustomUnitSystemName" devLabel="Custom" translation="Обычай" />
+	<label commandName="SimSIMetricUnitSystemName" devLabel="Metric (SI)" translation="Метрическая система (СИ)" />
+	<label commandName="SimSettingsGeneral" devLabel="Settings" translation="Настройки" />
+	<label commandName="SimSettingsMesh" devLabel="Mesh Settings" translation="Настройки сетки" />
+	<label commandName="SimUnitPercentage" devLabel="Percentage" translation="Процент" />
+	<label commandName="SimUnitPieces" devLabel="Pieces" translation="Куски" />
+	<label commandName="SimUnitsAcceleration" devLabel="Acceleration" translation="Ускорение" />
+	<label commandName="SimUnitsAngle" devLabel="Angle" translation="Угол" />
+	<label commandName="SimUnitsCurrent" devLabel="Current" translation="Текущий" />
+	<label commandName="SimUnitsElectricalResistance" devLabel="Electrical Resistance" translation="Электрическое сопротивление" />
+	<label commandName="SimUnitsEnergy" devLabel="Energy" translation="Энергия" />
+	<label commandName="SimUnitsForce" devLabel="Force" translation="Сила" />
+	<label commandName="SimUnitsLength" devLabel="Length" translation="Длина" />
+	<label commandName="SimUnitsMass" devLabel="Mass" translation="Масса" />
+	<label commandName="SimUnitsPower" devLabel="Power" translation="Власть" />
+	<label commandName="SimUnitsPressure" devLabel="Pressure" translation="Давление" />
+	<label commandName="SimUnitsTemprature" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimUnitsTime" devLabel="Time" translation="Время" />
+	<label commandName="SimUnitsVelocity" devLabel="Velocity" translation="Скорость" />
+	<label commandName="SimUnitsVoltage" devLabel="Voltage" translation="Напряжение" />
+	<label commandName="SimUnitsVolumeFlowRate" devLabel="Flow Rate" translation="Скорость потока" />
+	<label commandName="SimtitleProgress" devLabel="Progress" translation="Прогресс" />
+	<label commandName="SimusedStudyName" devLabel="Name of Study is already used!" translation="Название исследования уже использовано!" />
+</Resource>

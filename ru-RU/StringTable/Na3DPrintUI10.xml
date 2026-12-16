@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="3DPrint Environment" devLabel="3DPrint" translation="3DПечать" />
+	<label commandName="BaseDiameter" devLabel="Base Diameter" translation="Базовый диаметр" />
+	<label commandName="BrepBodySelection" devLabel="Components/Bodies" translation="Компоненты/Тела" />
+	<label commandName="ChooseObjectsCommand" devLabel="Choose Objects" translation="Выберите объекты" />
+	<label commandName="CustomRefinementOption" devLabel="Custom" translation="Обычай" />
+	<label commandName="DLPPrinter" devLabel="DLP Printer" translation="DLP-принтер" />
+	<label commandName="DefaultPrinter" devLabel="Default" translation="По умолчанию" />
+	<label commandName="Dremel" devLabel="Dremel 3D IdeaBuilder" translation="" />
+	<label commandName="DremelIdeaBuilder" devLabel="Dremel 3D Idea Builder" translation="Dremel 3D Конструктор идей" />
+	<label commandName="EmberPrinter" devLabel="Autodesk Ember" translation="Автодеск Эмбер" />
+	<label commandName="GenerateSupportsCommand" devLabel="Supports" translation="Поддерживает" />
+	<label commandName="GridAspectRatio" devLabel="Aspect Ratio" translation="Соотношение сторон" />
+	<label commandName="HighRefinementOption" devLabel="High" translation="Высокий" />
+	<label commandName="InspectFor3DPrintCommand" devLabel="Inspect For 3DPrint" translation="Проверить наличие 3DPrint" />
+	<label commandName="LowRefinementOption" devLabel="Low" translation="Низкий" />
+	<label commandName="Makerbot2mm" devLabel="Replicator 2mm" translation="Репликатор 2мм" />
+	<label commandName="Makerbot2mmHeavy" devLabel="Replicator 2mm Heavy" translation="Репликатор 2 мм тяжелый" />
+	<label commandName="Makerbot2mmThick" devLabel="Replicator 2mm Thick" translation="Репликатор толщиной 2 мм" />
+	<label commandName="Makerbot3mm" devLabel="Replicator 3mm" translation="Репликатор 3мм" />
+	<label commandName="MaximumEdgeLength" devLabel="Maximum Edge Length" translation="Максимальная длина кромки" />
+	<label commandName="MediumRefinementOption" devLabel="Medium" translation="Середина" />
+	<label commandName="MeshEntitySelection" devLabel="Mesh Body" translation="Сетчатое тело" />
+	<label commandName="NormalTolerance" devLabel="Normal Deviation" translation="Нормальное отклонение" />
+	<label commandName="NumberOfTriangles" devLabel="Number of Triangles" translation="Количество треугольников" />
+	<label commandName="PostDiameter" devLabel="Post Diameter" translation="Диаметр сообщения" />
+	<label commandName="PreviewGroupStart" devLabel="Preview" translation="Предварительный просмотр" />
+	<label commandName="PreviewMesh" devLabel="Preview Mesh" translation="Предварительный просмотр сетки" />
+	<label commandName="PrintConfigurationActivateCommand" devLabel="Activate PrintSetup" translation="Активировать настройку печати" />
+	<label commandName="PrintConfigurationActivateCommandTooltip" devLabel="Activate PrintSetup" translation="Активировать настройку печати" />
+	<label commandName="PrintConfigurationGroupBrowserLabel" devLabel="Print Setups" translation="Настройки печати" />
+	<label commandName="PrintSetupCommand" devLabel="Setup 3D Printer" translation="Настройка 3D-принтера" />
+	<label commandName="Printer" devLabel="Printer" translation="Принтер" />
+	<label commandName="PushBrepTo3DPrintWorkspaceCmd" devLabel="Send Body to 3D Print" translation="Отправить тело на 3D-печать" />
+	<label commandName="RefinementGroupStart" devLabel="Refinement Options" translation="Опции уточнения" />
+	<label commandName="RefinementOptionsInput" devLabel="Refinement" translation="Уточнение" />
+	<label commandName="SelectBodies" devLabel="Select bodies to add to 3DPrint" translation="Выберите тела для добавления в 3DPrint" />
+	<label commandName="SelectMeshBodies" devLabel="Select mesh bodies" translation="Выбор сетчатых тел" />
+	<label commandName="SupportDensity" devLabel="Support Density" translation="Поддержка плотности" />
+	<label commandName="SupportMinimumAngle" devLabel="Minimum Angle for Supports" translation="Минимальный угол для опор" />
+	<label commandName="SupportsType" devLabel="Supports Type" translation="Поддерживает тип" />
+	<label commandName="SurfaceTolerance" devLabel="Surface Deviation" translation="Отклонение поверхности" />
+	<label commandName="TipDiameter" devLabel="Tip Diameter" translation="Диаметр наконечника" />
+	<label commandName="TypeA" devLabel="Type A Series 1" translation="Тип А Серия 1" />
+	<label commandName="Ultimaker2_3mm" devLabel="Ultimaker2 3mm" translation="Ультимейкер2 3 мм" />
+	<label commandName="lclz3DPrintModify" devLabel="Modify" translation="Изменить" />
+	<label commandName="lclz3DPrintSetup" devLabel="Setup" translation="Настраивать" />
+	<label commandName="lclz3DPrintTab" devLabel="3D Print" translation="3D-печать" />
+	<label commandName="lclzInspectFor3DPrintDesc1" devLabel="Inspects a mesh for issues related to printability." translation="Проверяет сетку на наличие проблем, связанных с возможностью печати." />
+	<label commandName="lclzPrintSetupCmdDesc1" devLabel="Set up a 3D Print Job." translation="Настройте задание на 3D-печать." />
+</Resource>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="ExitMeshPanel" devLabel="Close" translation="Закрывать" />
+	<label commandName="ExpandToConnectedSel" devLabel="Expand to Connected" translation="Развернуть до Подключено" />
+	<label commandName="ExpandToGroupSel" devLabel="Expand to Face Group" translation="Развернуть до группы лиц" />
+	<label commandName="GrowMeshSel" devLabel="Grow Selection" translation="Расширить выбор" />
+	<label commandName="InvertMeshSel" devLabel="Invert Selection" translation="Инвертировать выделение" />
+	<label commandName="Mesh Environment" devLabel="Mesh" translation="сетка" />
+	<label commandName="MeshColorCommand" devLabel="Face Groups" translation="Группы лиц" />
+	<label commandName="MeshFaceGroupOffCommand" devLabel="FaceGroup Off" translation="Группа лиц выключена" />
+	<label commandName="MeshFaceGroupOnCommand" devLabel="FaceGroup On" translation="Группа лиц включена" />
+	<label commandName="MeshSelectionPalette" devLabel="Mesh Palette" translation="Сетчатая палитра" />
+	<label commandName="MeshStyleCommand" devLabel="Mesh Display" translation="Сетчатый дисплей" />
+	<label commandName="ShrinkMeshSel" devLabel="Shrink Selection" translation="Сжать выделение" />
+	<label commandName="lclzMeshBaseFeatureCreationDesc1" devLabel="Enters Mesh mode and inserts a mesh feature into the timeline. Use Mesh tools to modify and repair mesh geometry." translation="Вход в режим сетки и вставка объекта сетки на временную шкалу. Используйте инструменты «Сетка» для изменения и восстановления геометрии сетки." />
+	<label commandName="lclzMeshBaseFeatureCreationDesc2" devLabel="Select Finish Mesh to exit out of the mode." translation="Выберите Finish Mesh, чтобы выйти из режима." />
+	<label commandName="lclzMeshBaseFeatureStopDesc1" devLabel="Finishes the Mesh feature." translation="Завершает функцию сетки." />
+	<label commandName="lclzMeshWorkspaceTitle" devLabel="Repairs mesh geometry. Access commands to remesh and repair triangulated mesh bodies." translation="Восстанавливает геометрию сетки. Доступ к командам для изменения сетки и восстановления триангулированных сетчатых тел." />
+</Resource>

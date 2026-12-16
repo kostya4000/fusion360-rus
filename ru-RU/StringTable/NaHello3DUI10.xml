@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="AllSupportedFiles" devLabel="All supported files ( %1% ) ;;" translation="Все поддерживаемые файлы ( %1% );;" />
+	<label commandName="DeleteFacesInput" devLabel="Faces" translation="Лица" />
+	<label commandName="Entry 1" devLabel="One" translation="Один" />
+	<label commandName="Entry 2" devLabel="Valid" translation="Действительный" />
+	<label commandName="Entry 3" devLabel="Not Valid" translation="Недействительно" />
+	<label commandName="Entry 4" devLabel="Four" translation="Четыре" />
+	<label commandName="FilletEdgesCornerOptionInput" devLabel="Corner Option" translation="Угловой вариант" />
+	<label commandName="FilletEdgesEdgesInput" devLabel="Edges" translation="Края" />
+	<label commandName="FilletEdgesRadiusInput" devLabel="Radius" translation="Радиус" />
+	<label commandName="FirstEnvironment" devLabel="First FOR DELETION" translation="Первый ДЛЯ УДАЛЕНИЯ" />
+	<label commandName="Hello3DDeleteFaces" devLabel="Delete Faces" translation="Удалить лица" />
+	<label commandName="Hello3DFilletEdges" devLabel="Fillet Edges" translation="Края скругления" />
+	<label commandName="Hello3DForDeletionEnvironment" devLabel="For Deletion" translation="Для удаления" />
+	<label commandName="Hello3DImportCommand" devLabel="Import" translation="Импорт" />
+	<label commandName="Hello3DMoveComponents" devLabel="Move Components" translation="Переместить компоненты" />
+	<label commandName="Hello3DOffsetFaces" devLabel="Offset Faces" translation="Смещенные грани" />
+	<label commandName="Hello3DSelectFaceForOffset" devLabel="Select face(s) to offset" translation="Выберите грань(и) для смещения" />
+	<label commandName="Hello3DShellBody" devLabel="Shell Body" translation="Корпус корпуса" />
+	<label commandName="Hello3DTestAngleManipulator" devLabel="Test Angle Manipulator" translation="Тестовый угловой манипулятор" />
+	<label commandName="Hello3DTestDistanceManipulator" devLabel="Test Distance Manipulator" translation="Тестовое расстояние манипулятора" />
+	<label commandName="Hello3DTestMultipleSelections" devLabel="Test Multiple Selections" translation="Тестирование нескольких вариантов" />
+	<label commandName="Hello3DTestPlanarMoveManipulator" devLabel="Test Planar Move Manipulator" translation="Тестирование манипулятора плоского перемещения" />
+	<label commandName="Hello3DTestToggleCommand" devLabel="Test Toggle Command" translation="Тестовая команда переключения" />
+	<label commandName="Hello3DTestToolTipCommand" devLabel="Test ToolTip" translation="Подсказка по тестированию" />
+	<label commandName="Hello3DTestTweakManipulator" devLabel="Test Tweak Manipulator" translation="Тестовая настройка манипулятора" />
+	<label commandName="Hello3DTweakFaces" devLabel="Tweak Faces" translation="Настроить лица" />
+	<label commandName="Hello3dInternalOnlyEnvironment" devLabel="Internal Only" translation="Только внутренний" />
+	<label commandName="Modeling Environment" devLabel="Modeling" translation="Моделирование" />
+	<label commandName="MoveComp" devLabel="Select components to move" translation="Выберите компоненты для перемещения" />
+	<label commandName="MoveCompGrounded" devLabel="Grounded component cannot be moved" translation="Заземленный компонент невозможно переместить" />
+	<label commandName="MoveCompNothing" devLabel="" translation="" />
+	<label commandName="MoveCompRoot" devLabel="Root component cannot be moved" translation="Корневой компонент нельзя переместить" />
+	<label commandName="MoveComponentsComponentsInput" devLabel="Components" translation="Компоненты" />
+	<label commandName="MoveComponentsTransformInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="OffsetFacesDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="OffsetFacesFacesInput" devLabel="Faces" translation="Лица" />
+	<label commandName="OffsetFacesTransformInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="ReblendRadiusInput" devLabel="Radius" translation="Радиус" />
+	<label commandName="SecondEnvironment" devLabel="Second FOR DELETION" translation="Второй ДЛЯ УДАЛЕНИЯ" />
+	<label commandName="ShellBodyFacesInput" devLabel="Faces" translation="Лица" />
+	<label commandName="ShellBodyThicknessInput" devLabel="Thickness" translation="Толщина" />
+	<label commandName="TestAngleManipulatorAngleInput" devLabel="Angle" translation="Угол" />
+	<label commandName="TestAngleManipulatorAngleInput2" devLabel="Angle 2 (unused)" translation="Угол 2 (не используется)" />
+	<label commandName="TestAngleManipulatorAngleInput3" devLabel="Angle 3 (unused)" translation="Угол 3 (не используется)" />
+	<label commandName="TestAngleManipulatorEdgesInput" devLabel="Edges" translation="Края" />
+	<label commandName="TestAngleManipulatorGroupStart" devLabel="Angle Inputs" translation="Угловые входы" />
+	<label commandName="TestDropDownInput" devLabel="DropDown" translation="Падать" />
+	<label commandName="TestManipulatorDistanceInput" devLabel="Distance" translation="Расстояние" />
+	<label commandName="TestManipulatorFacesInput" devLabel="Faces" translation="Лица" />
+	<label commandName="TestManipulatorXInput" devLabel="X" translation="Х" />
+	<label commandName="TestManipulatorYInput" devLabel="Y" translation="Да" />
+	<label commandName="TestManipulatorsEdgesInput" devLabel="Edges" translation="Края" />
+	<label commandName="TestMultipleSelectionsMultipleComponentsInput" devLabel="Multiple Components" translation="Несколько компонентов" />
+	<label commandName="TestMultipleSelectionsMultipleEdgesInput" devLabel="Multiple Edges" translation="Несколько ребер" />
+	<label commandName="TestMultipleSelectionsMultipleFacesInput" devLabel="Multiple Faces" translation="Несколько лиц" />
+	<label commandName="TestMultipleSelectionsMultipleVerticesInput" devLabel="Multiple Vertices" translation="Несколько вершин" />
+	<label commandName="TestMultipleSelectionsSinglePlanerFaceInput" devLabel="Single Planar Face" translation="Одиночная плоская грань" />
+	<label commandName="TestMultipleSelectionsSingleStraightEdgeInput" devLabel="Single Straight Edge" translation="Одиночный прямой край" />
+	<label commandName="TestReorderEdgesInput" devLabel="Reorder Edges" translation="Изменение порядка краев" />
+	<label commandName="TestReorderFacesInput" devLabel="Reorder Faces" translation="Изменение порядка лиц" />
+	<label commandName="TweakFacesFacesInput" devLabel="Faces" translation="Лица" />
+	<label commandName="VisualizationEnvironment" devLabel="Visualization (to delete)" translation="Визуализация (удалить)" />
+	<label commandName="lclzDebug" devLabel="Debug" translation="Отлаживать" />
+	<label commandName="lclzFirst" devLabel="First" translation="Первый" />
+	<label commandName="lclzForDeletion" devLabel="For Deletion" translation="Для удаления" />
+	<label commandName="lclzHello3DComponents1" devLabel="Transforms the selected components." translation="Преобразует выбранные компоненты." />
+	<label commandName="lclzHello3DComponents2" devLabel="Select the components to move then specify the distance and angle. You can undo individual steps." translation="Выберите компоненты для перемещения, затем укажите расстояние и угол. Вы можете отменить отдельные шаги." />
+	<label commandName="lclzHello3DImportToolTipDesc1" devLabel="Allows simple import into Hello3D to build content." translation="Позволяет простой импорт в Hello3D для создания контента." />
+	<label commandName="lclzHello3DOffsetFaceCommandDesc1" devLabel="Offsets the selected faces." translation="Смещает выбранные грани." />
+	<label commandName="lclzHello3DOffsetFaceCommandDesc2" devLabel="Select the faces to offset and then specify the distance." translation="Выберите грани для смещения, а затем укажите расстояние." />
+	<label commandName="lclzHello3DOffsetFaceCommandDesc3" devLabel="Sample command showing the Command Framework, preview on mouse move and undoable steps." translation="Пример команды, показывающий структуру команд, предварительный просмотр при перемещении мыши и действия, которые можно отменить." />
+	<label commandName="lclzHello3DOffsetFaceTipsAndTricksItem1" devLabel="Select the face that you want to offset." translation="Выберите грань, которую вы хотите сместить." />
+	<label commandName="lclzHello3DOffsetFaceTipsAndTricksItem2" devLabel="You can use the command on filleted faces too." translation="Вы также можете использовать эту команду для скругленных граней." />
+	<label commandName="lclzHello3DOffsetFaceTipsAndTricksTitle" devLabel="Offset Face Tips and Tricks." translation="Советы и рекомендации по смещению лица." />
+	<label commandName="lclzHello3DTestDistanceManipulatorToolTipDesc1" devLabel="Shows how to use a distance manipulator outside the Command Framework." translation="Показывает, как использовать манипулятор расстояния вне Command Framework." />
+	<label commandName="lclzHello3DTestDistanceManipulatorToolTipDesc2" devLabel="Doesn't use the Command Framework and hence not recommended." translation="Не использует Command Framework и поэтому не рекомендуется." />
+	<label commandName="lclzHello3DTestMultipleSelectionsToolTipDesc1" devLabel="Shows how to get different selections outside the Command Framework." translation="Показывает, как получить различные варианты выбора за пределами Command Framework." />
+	<label commandName="lclzHello3DTestMultipleSelectionsToolTipDesc2" devLabel="Doesn't use the Command Framework and hence not recommended." translation="Не использует Command Framework и поэтому не рекомендуется." />
+	<label commandName="lclzHello3DTestToggleToolTipDesc1" devLabel="Shows how a command can be used as a toggle and change the behavior of other commands." translation="Показывает, как команду можно использовать в качестве переключателя и изменять поведение других команд." />
+	<label commandName="lclzHello3DTestToolTipDesc1" devLabel="This command intends to demonstrates the progressive tooltip and tips and tricks!" translation="Эта команда намерена продемонстрировать прогрессивную подсказку, а также советы и рекомендации!" />
+	<label commandName="lclzHello3DTestToolTipDesc2" devLabel="If you execute the command, you can find tips and tricks by clicking the green button lower right." translation="Если вы выполните команду, вы сможете найти советы и подсказки, нажав зеленую кнопку внизу справа." />
+	<label commandName="lclzHello3DTestToolTipText" devLabel="Test ToolTip" translation="Подсказка по тестированию" />
+	<label commandName="lclzModeling" devLabel="Modeling" translation="Моделирование" />
+	<label commandName="lclzSecond" devLabel="Second" translation="Второй" />
+	<label commandName="lclzSelect" devLabel="Select" translation="Выбирать" />
+	<label commandName="lclzTest" devLabel="Test" translation="Тест" />
+	<label commandName="lclzTipsAndTricksTestItem1" devLabel="Command &lt;b&gt;Hello World&lt;/b&gt; Context Tips and Tricks" translation="Контекстные советы и подсказки по команде &lt;b&gt;Hello World&lt;/b&gt;" />
+	<label commandName="lclzTipsAndTricksTestItem2" devLabel="Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks." translation="Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды." />
+	<label commandName="lclzTipsAndTricksTestItem3" devLabel="Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks. Command Context Tips and Tricks." translation="Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды. Советы и рекомендации по контексту команды." />
+	<label commandName="lclzTipsAndTricksTestTitle" devLabel="Command Context Tips and Tricks" translation="Советы и рекомендации по контексту команды" />
+	<label commandName="lclzVisualization" devLabel="Visualization" translation="Визуализация" />
+</Resource>

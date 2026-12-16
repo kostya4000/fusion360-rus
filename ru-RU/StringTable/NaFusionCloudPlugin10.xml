@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="Add Length" devLabel="Add Length" translation="Добавить длину" />
+	<label commandName="Add Size" devLabel="Add Size" translation="Добавить размер" />
+	<label commandName="GenerateConfigGenerateFailed" devLabel="Failed to generate new Configuration document." translation="Не удалось создать новый документ конфигурации." />
+	<label commandName="MalwareScanQuarantineMsgGeneric" devLabel="Access to this file has been blocked to protect your safety as it contains content deemed malicious and violates Autodesk policies. Please reach out to Autodesk Support for assistance (Error Code: 409)." translation="Доступ к этому файлу заблокирован в целях обеспечения вашей безопасности, поскольку он содержит содержимое, которое считается вредоносным и нарушает политику Autodesk. Обратитесь за помощью в службу поддержки Autodesk (код ошибки: 409)." />
+	<label commandName="MalwareScanQuarantineTitle" devLabel="Security Alert" translation="Оповещение безопасности" />
+	<label commandName="Modify Fastener" devLabel="Modify Fastener" translation="Изменить крепеж" />
+	<label commandName="TimelineBuilderDocumentSuffix" devLabel="AutoTimeline" translation="Автотаймлайн" />
+	<label commandName="TimelineBuilderFailedHeading" devLabel="Timeline reconstruction failed" translation="Реконструкция временной шкалы не удалась" />
+	<label commandName="TimelineBuilderFailedMessage" devLabel="An error occurred during timeline reconstruction" translation="Произошла ошибка во время реконструкции временной шкалы." />
+	<label commandName="TimelineBuilderJobName" devLabel="Timeline Builder" translation="Построитель временной шкалы" />
+	<label commandName="TimelineBuilderProgressTooltipInFailedMessage" devLabel="We couldn't generate the timeline. Please try again." translation="Нам не удалось создать временную шкалу. Пожалуйста, попробуйте еще раз." />
+	<label commandName="TimelineBuilderProgressTooltipInFailedTitle" devLabel="Timeline generation failed" translation="Не удалось создать временную шкалу." />
+	<label commandName="TimelineBuilderProgressTooltipInProgressMessage" devLabel="We're creating your timeline. You'll be notified when it's ready." translation="Мы создаем вашу ленту. Вы получите уведомление, когда оно будет готово." />
+	<label commandName="TimelineBuilderProgressTooltipInProgressTitle" devLabel="Timeline generation in progress" translation="Выполняется создание временной шкалы" />
+	<label commandName="TimelineBuilderSuccessAction" devLabel="Open timeline" translation="Открыть временную шкалу" />
+	<label commandName="TimelineBuilderSuccessMessage" devLabel="Timeline is ready to review." translation="Сроки готовы к просмотру." />
+</Resource>

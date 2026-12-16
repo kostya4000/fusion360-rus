@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="SimCFDEmptyLoadCmdType" devLabel="Empty" translation="Пустой" />
+	<label commandName="SimCFDLoadsCmd" devLabel="CFD Loads" translation="CFD нагрузки" />
+	<label commandName="SimCFDLoadsDescription" devLabel="Applies CFD loads to selected geometry." translation="Применяет нагрузки CFD к выбранной геометрии." />
+	<label commandName="SimCFDLoadsEditCmd" devLabel="Edit CFD Loads" translation="Редактирование загрузки CFD" />
+	<label commandName="SimCFDLoadsLoadTypeCombo" devLabel="Load Type" translation="Тип нагрузки" />
+	<label commandName="SimCFDLoadsLoadTypeEmptyDescription" devLabel="SimCFDLoadsLoadTypeEmptyDescription" translation="" />
+	<label commandName="SimCFDLoadsLoadTypeEmptyText" devLabel="Empty" translation="Пустой" />
+	<label commandName="SimCFDLoadsLoadTypePressureDescription" devLabel="SimCFDLoadsLoadTypePressureDescription" translation="" />
+	<label commandName="SimCFDLoadsLoadTypePressureText" devLabel="Pressure" translation="Давление" />
+	<label commandName="SimCFDLoadsLoadTypeSlipSymmetryDescription" devLabel="SimCFDLoadsLoadTypeSlipSymmetryDescription" translation="" />
+	<label commandName="SimCFDLoadsLoadTypeSlipSymmetryText" devLabel="Slip/Symmetry" translation="Скольжение/Симметрия" />
+	<label commandName="SimCFDLoadsLoadTypeTemperatureDescription" devLabel="SimCFDLoadsLoadTypeTemperatureDescription" translation="" />
+	<label commandName="SimCFDLoadsLoadTypeTemperatureText" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimCFDLoadsLoadTypeTotalHeatFluxDescription" devLabel="SimCFDLoadsLoadTypeTotalHeatFluxDescription" translation="" />
+	<label commandName="SimCFDLoadsLoadTypeTotalHeatFluxText" devLabel="Total Heat Flux" translation="Общий тепловой поток" />
+	<label commandName="SimCFDLoadsLoadTypeVelocityDescription" devLabel="SimCFDLoadsLoadTypeVelocityDescription" translation="" />
+	<label commandName="SimCFDLoadsLoadTypeVelocityText" devLabel="Velocity" translation="Скорость" />
+	<label commandName="SimCFDLoadsLoadTypeVolumeFlowRateDescription" devLabel="SimCFDLoadsLoadTypeVolumeFlowRateDescription" translation="" />
+	<label commandName="SimCFDLoadsLoadTypeVolumeFlowRateText" devLabel="Volume Flow Rate" translation="Объемный расход" />
+	<label commandName="SimCFDLoadsPressureCmd" devLabel="Pressure" translation="Давление" />
+	<label commandName="SimCFDLoadsSelection" devLabel="Selection" translation="Выбор" />
+	<label commandName="SimCFDLoadsSlipSymmetryCmd" devLabel="Slip/Symmetry" translation="Скольжение/Симметрия" />
+	<label commandName="SimCFDLoadsText" devLabel="CFD Loads" translation="CFD нагрузки" />
+	<label commandName="SimCFDLoadsVFRCmd" devLabel="Volume Flow Rate" translation="Объемный расход" />
+	<label commandName="SimCFDLoadsVelocityCmd" devLabel="Velocity" translation="Скорость" />
+	<label commandName="SimCFDPressureLoadCmdType" devLabel="Pressure" translation="Давление" />
+	<label commandName="SimCFDPressureLoadOverridenUnitEnabler" devLabel="Change Units" translation="Изменить единицы" />
+	<label commandName="SimCFDPressureLoadOverridenUnitSwitcher" devLabel="Units" translation="Единицы" />
+	<label commandName="SimCFDPressureLoadType" devLabel="Type" translation="Тип" />
+	<label commandName="SimCFDPressureLoadTypeAbsolute" devLabel="Absolute" translation="Абсолютный" />
+	<label commandName="SimCFDPressureLoadTypeGage" devLabel="Gage" translation="Гейдж" />
+	<label commandName="SimCFDPressureLoadValue" devLabel="Value" translation="Ценить" />
+	<label commandName="SimCFDSlipSymmetryLoadCmdType" devLabel="Slip/Symmetry" translation="Скольжение/Симметрия" />
+	<label commandName="SimCFDTemperatureLoadCmdType" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimCFDTemperatureLoadOverridenUnitEnabler" devLabel="Change Units" translation="Изменить единицы" />
+	<label commandName="SimCFDTemperatureLoadOverridenUnitSwitcher" devLabel="Units" translation="Единицы" />
+	<label commandName="SimCFDTemperatureLoadValue" devLabel="Value" translation="Ценить" />
+	<label commandName="SimCFDTotalHeatFluxLoadCmdType" devLabel="Total Heat Flux" translation="Общий тепловой поток" />
+	<label commandName="SimCFDTotalHeatFluxLoadOverridenUnitEnabler" devLabel="Change Units" translation="Изменить единицы" />
+	<label commandName="SimCFDTotalHeatFluxLoadOverridenUnitSwitcher" devLabel="Units" translation="Единицы" />
+	<label commandName="SimCFDTotalHeatFluxLoadValue" devLabel="Value" translation="Ценить" />
+	<label commandName="SimCFDVelocityLoadCmdType" devLabel="Velocity" translation="Скорость" />
+	<label commandName="SimCFDVelocityLoadDirection" devLabel="Flip Direction" translation="Перевернуть направление" />
+	<label commandName="SimCFDVelocityLoadFullyDeveloped" devLabel="Fully Developed" translation="Полностью развитый" />
+	<label commandName="SimCFDVelocityLoadOverridenUnitEnabler" devLabel="Change Units" translation="Изменить единицы" />
+	<label commandName="SimCFDVelocityLoadOverridenUnitSwitcher" devLabel="Units" translation="Единицы" />
+	<label commandName="SimCFDVelocityLoadValue" devLabel="Value" translation="Ценить" />
+	<label commandName="SimCFDVolumeFlowRateLoadCmdType" devLabel="Volume Flow Rate" translation="Объемный расход" />
+	<label commandName="SimCFDVolumeFlowRateLoadDirection" devLabel="Flip Direction" translation="Перевернуть направление" />
+	<label commandName="SimCFDVolumeFlowRateLoadFullyDeveloped" devLabel="Fully Developed" translation="Полностью развитый" />
+	<label commandName="SimCFDVolumeFlowRateLoadOverridenUnitEnabler" devLabel="Change Units" translation="Изменить единицы" />
+	<label commandName="SimCFDVolumeFlowRateLoadOverridenUnitSwitcher" devLabel="Units" translation="Единицы" />
+	<label commandName="SimCFDVolumeFlowRateLoadValue" devLabel="Value" translation="Ценить" />
+	<label commandName="SimCommandUnitSystemName" devLabel="Override Unit System" translation="Переопределить систему единиц" />
+	<label commandName="SimInchImperialUnitSystemName" devLabel="U.S. (in)" translation="США (в)" />
+	<label commandName="SimSICustomUnitSystemName" devLabel="Custom" translation="Обычай" />
+	<label commandName="SimSIMetricUnitSystemName" devLabel="Metric (SI)" translation="Метрическая система (СИ)" />
+	<label commandName="SimUnitPercentage" devLabel="Percentage" translation="Процент" />
+	<label commandName="SimUnitPieces" devLabel="Pieces" translation="Куски" />
+	<label commandName="SimUnitsAcceleration" devLabel="Acceleration" translation="Ускорение" />
+	<label commandName="SimUnitsAngle" devLabel="Angle" translation="Угол" />
+	<label commandName="SimUnitsCurrent" devLabel="Current" translation="Текущий" />
+	<label commandName="SimUnitsElectricalResistance" devLabel="Electrical Resistance" translation="Электрическое сопротивление" />
+	<label commandName="SimUnitsEnergy" devLabel="Energy" translation="Энергия" />
+	<label commandName="SimUnitsForce" devLabel="Force" translation="Сила" />
+	<label commandName="SimUnitsLength" devLabel="Length" translation="Длина" />
+	<label commandName="SimUnitsMass" devLabel="Mass" translation="Масса" />
+	<label commandName="SimUnitsPower" devLabel="Power" translation="Власть" />
+	<label commandName="SimUnitsPressure" devLabel="Pressure" translation="Давление" />
+	<label commandName="SimUnitsTemprature" devLabel="Temperature" translation="Температура" />
+	<label commandName="SimUnitsTime" devLabel="Time" translation="Время" />
+	<label commandName="SimUnitsVelocity" devLabel="Velocity" translation="Скорость" />
+	<label commandName="SimUnitsVoltage" devLabel="Voltage" translation="Напряжение" />
+	<label commandName="SimUnitsVolumeFlowRate" devLabel="Flow Rate" translation="Скорость потока" />
+	<label commandName="lclzSimCFDLoadsDesc" devLabel="Applies CFD loads to selected geometry." translation="Применяет нагрузки CFD к выбранной геометрии." />
+	<label commandName="lclzSimCFDLoadsPressureDesc1" devLabel="Assign a flow pressure at an opening." translation="Назначьте давление потока на отверстии." />
+	<label commandName="lclzSimCFDLoadsPressureDesc2" devLabel="To define an outlet, assign a pressure condition of 0 gage." translation="Чтобы определить выход, назначьте условие давления 0 манометрического." />
+	<label commandName="lclzSimCFDLoadsPressureDesc3" devLabel="To simulate a pressure drop across a device, assign the known pressure drop at the inlet (as a gage pressure), and a pressure value of 0 at the outlet." translation="Чтобы смоделировать падение давления на устройстве, назначьте известное падение давления на входе (как избыточное давление) и значение давления 0 на выходе." />
+	<label commandName="lclzSimCFDLoadsVelocityDesc1" devLabel="Assign a flow velocity at an opening." translation="Назначьте скорость потока в отверстии." />
+	<label commandName="lclzSimCFDLoadsVelocityDesc2" devLabel="Velocity is primarily used at inlets, and must be assigned to planar surfaces." translation="Скорость в основном используется на входах и должна быть присвоена плоским поверхностям." />
+	<label commandName="lclzSimCFDLoadsVolumeFlowRateDesc1" devLabel="Assign a constant volumetric flow rate at an opening." translation="Назначьте постоянный объемный расход на отверстии." />
+	<label commandName="lclzSimCFDLoadsVolumeFlowRateDesc2" devLabel="Volume Flow Rate is primarily used at inlets, and must be applied to planar surfaces. It is particularly useful for constant density flow simulations." translation="Объемный расход в основном используется на входах и должен применяться к плоским поверхностям. Это особенно полезно для моделирования потока с постоянной плотностью." />
+</Resource>

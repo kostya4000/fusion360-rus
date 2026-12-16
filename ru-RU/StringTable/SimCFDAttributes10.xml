@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resource>
+	<label commandName="SimBrowserNodeForLoadsNotFound" devLabel="Browser node for Loads not found" translation="Узел браузера для нагрузок не найден" />
+	<label commandName="SimCFDValue" devLabel="Value" translation="Ценить" />
+	<label commandName="SimCaseIsMissing" devLabel="Study is missing" translation="Исследование отсутствует" />
+	<label commandName="SimFailedToCreateBrowserNodeForPressureLoad" devLabel="Failed to create Browser node for Pressure Load" translation="Не удалось создать узел браузера для нагрузки давлением." />
+	<label commandName="SimFailedToCreateBrowserNodeForSlipSymmetryLoad" devLabel="Failed to create Browser node for Slip/Symmetry Load" translation="Не удалось создать узел браузера для нагрузки скольжения/симметрии." />
+	<label commandName="SimFailedToCreateBrowserNodeForTemperatureLoad" devLabel="Failed to create Browser node for Temperature Load" translation="Не удалось создать узел браузера для температурной нагрузки." />
+	<label commandName="SimFailedToCreateBrowserNodeForTotalHeatFluxLoad" devLabel="Failed to create Browser node for Total Heat Flux Load" translation="Не удалось создать узел браузера для общей нагрузки теплового потока." />
+	<label commandName="SimFailedToCreateBrowserNodeForVelocityLoad" devLabel="Failed to create Browser node for Velocity Load" translation="Не удалось создать узел браузера для скоростной нагрузки." />
+	<label commandName="SimFailedToCreateBrowserNodeForVolumeFlowRateLoad" devLabel="Failed to create Browser node for Volume Flow Rate Load" translation="Не удалось создать узел браузера для нагрузки по объемному расходу." />
+	<label commandName="SimFormatForNewNameSimCFDPressureLoad" devLabel="Pressure:%1%" translation="Давление:%1%" />
+	<label commandName="SimFormatForNewNameSimCFDTemperatureLoad" devLabel="Temperature:%1%" translation="Температура:%1%" />
+	<label commandName="SimFormatForNewNameSimSlipSymmetryLoad" devLabel="Slip/Symmetry:%1%" translation="Скольжение/Симметрия:%1%" />
+	<label commandName="SimFormatForNewNameSimTotalHeatFluxLoad" devLabel="Total Heat Flux:%1%" translation="Общий тепловой поток:%1%" />
+	<label commandName="SimFormatForNewNameSimVelocityLoad" devLabel="Velocity:%1%" translation="Скорость:%1%" />
+	<label commandName="SimFormatForNewNameSimVolumeFlowRateLoad" devLabel="Volume Flow Rate:%1%" translation="Объемный расход:%1%" />
+	<label commandName="SimModelRef" devLabel="Model Reference " translation="Ссылка на модель " />
+	<label commandName="SimNothingIsSelected" devLabel="Nothing is selected." translation="Ничего не выбрано." />
+</Resource>
